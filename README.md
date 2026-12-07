@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-torch-filament.webp" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-torch-filament.webp?v=1" /></a>
 </p>
 
 <h4 align="center">Infolist component to highlight code using Torchlight Engine</h4>
